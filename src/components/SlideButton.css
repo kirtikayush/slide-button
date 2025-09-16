@@ -1,0 +1,51 @@
+.button {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  cursor: pointer;
+  background-color: var(--background-color, #111);
+  transition: var(--button-transition, background-color 0.3s ease);
+  box-shadow: var(--button-shadow, 0 10px 20px rgba(0, 0, 0, 0.3));
+}
+
+.button:hover {
+  background-color: var(--hover-background-color, #444);
+}
+
+.logo-container,
+.icon-container,
+.text-container {
+  position: absolute;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transition: var(--element-transition, transform 0.5s ease, opacity 0.5s ease);
+  color: var(--text-color, white);
+  font-size: var(--font-size, 1.5rem);
+}
+
+.logo-container {
+  left: var(--logo-left, 20px);
+}
+
+.text-container {
+  right: var(--text-right, 20px);
+}
+
+.button:hover .text-container {
+  transform: var(--text-hover-transform, translateX(-22%));
+}
+
+.button:hover .logo-container {
+  transform: var(--logo-hover-transform, translateX(-260%));
+}
+
+.icon-container {
+  right: var(--icon-right, -40px);
+}
+
+.button:hover .icon-container {
+  transform: var(--icon-hover-transform, translateX(-240%));
+}
